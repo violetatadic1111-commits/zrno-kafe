@@ -1,0 +1,287 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: normal;
+    color: white;
+    background-color: black;
+}
+h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: normal;
+}
+.zaglavlje{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 70px;
+}
+.logo{ 
+    font-size: 30px;
+    font-weight: normal;
+}
+.navigacija{
+    list-style: none;
+    justify-content: right;
+    display: flex;
+    gap: 80px;
+}
+.navigacija a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+.navigacija a:hover{
+    color: #c98a63;
+}
+.dugme{
+    display: inline-block;
+    background-color: #6b3424;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    padding: 15px 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    cursor: pointer;
+}
+.dugme:hover{
+    background-color: #8a4630;
+}
+.vrh{
+    background-color: black;
+    padding: 0 120px 50px;
+}
+.naslov{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: normal;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.donji{
+    min-height: 630px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 40px;
+}
+.donji h2{
+    font-size: 30px;
+    
+}
+.donji.pocetna{ 
+    background-image: url("../slike/donja\ slika.jpeg");
+}
+.donji.kontakt{
+    background-image: url(../slike/kontakt.jpg);
+}
+.podnozje{
+    background-color: black;
+    text-align: center;
+    padding: 25px 20px 45px;
+}
+.podnozje p{
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+
+.pocetna{
+    background-image: url("../slike/pozadina1.jpg");
+    background-size: cover;
+    min-height: 680px;
+    padding: 0 115px;
+}
+.uvod{
+    padding-top: 200px;
+}
+.uvod h2{
+    font-size: 40px;
+}
+.uvod p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+}
+.onama{
+    background-color: #a96a4b;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 90px 95px 100px 80px;
+}
+
+h2 {
+    font-family: 'Instrument Serif', serif;
+    font-weight: normal;
+}
+
+.onama-tekst {
+    max-width: 520px;
+}
+
+.onama-tekst h2 {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.onama-tekst p {
+    font-size: 20px;
+    text-align: justify;
+    margin-bottom: 40px;
+}
+.onama-slika{
+    width: 440px;
+    height: 660px;
+    border-radius: 60px;
+}
+
+
+
+.meni {
+    background-color: #a96a4b;
+    padding: 150px 100px 80px;
+}
+.proizvodi {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 70px 40px;
+    margin-bottom: 110px;
+}
+.kafa {
+    position: relative;
+    text-align: center;
+}
+.kafa img {
+    width: 280px;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 35px;
+}
+.kafa p {
+    font-size: 20px;
+    margin-top: 30px;
+}
+.novo {
+    position: absolute;
+    top: 15px;
+    right: 80px;
+    background-color: #6b3424;
+    border-radius: 20px;
+    padding: 6px 20px;
+    font-size: 15px;
+}
+.ponuda {
+    background-color: #2b1414;
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px 50px 70px 60px;
+}
+.grupa {
+    margin: 30px 0;
+}
+.grupa p {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: normal;
+}
+.ponuda-slika {
+    width: 430px;
+    height: 470px;
+    object-fit: cover;
+    border-radius: 45px;
+}
+
+
+.kontakt{
+    background-color: #a96a4b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 90px 25px 110px;
+}
+.polje{
+    width: 260px;
+    background: white;
+    color: black;
+    font-size: 15px;
+    padding: 10px 0;
+}
+.forma label{
+    display: block;
+    font-size: 20px;
+    font-weight: normal;
+    margin-top: 30px;
+}
+.veliko-polje {
+    display: block;
+    width: 405px;
+    height: 160px;
+    background: wheat;
+    color: black;
+    font-family: 'Lexend', sans-serif;
+    font-size: 18px;
+    padding: 10px;
+    margin: 15px 0 15px;
+}
+.kontakt-video {
+    width: 500px;
+    height: 665px;
+    object-fit: cover;
+    border-radius: 70px;
+}
+.naslovmeni{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: normal;
+    font-size: 35px;
+    margin-left: 30px;
+}
+
+
+@media (max-width: 768px){
+    .pocetna{
+        padding: 0 25px 50px;
+        min-height: auto;
+        background-position: 70%;
+    }
+    .zaglavlje{
+        flex-direction: column;
+        gap: 20px;
+        padding-top: 30px;
+    }
+    .navigacija{
+        gap: 30px;
+    }
+
+    .uvod{
+        padding-top: 80sspx;
+    }
+    .uvod p{
+        font-size: 20px;
+    }
+    .uvod h2{
+        font-size: 40px;
+    }
+    .onama{
+        flex-direction: column;
+        padding: 50px 25px;
+    }
+    .onama-tekst h2{
+        font-size: 45px;
+    }
+    .onama-tekst p{
+        font-size: 15px;
+    }
+    .onama-slika{
+        object-position: center;   
+        width: 100%;
+        height: 400px;
+    }
+    .donji h2{
+        font-size: 25px;
+    }
+    .podnozje{
+        font-size: 20px;
+    }
+}
